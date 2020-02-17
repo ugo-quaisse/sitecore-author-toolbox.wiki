@@ -13,6 +13,15 @@ This extension will help you to save a lot of time by providing a set of handy t
 * Show Favorites in Content Tree
 * Resume form where you left in Sitecore after login/reload
 * Character counter
+* Auto Expand Tree
+* Translate Mode Copy Button
+* Experience Editor Quick Tabs
+
+What's new in 1.6.1:
+* Translate Mode Copy Button
+* Experience Editor Quick Tabs
+* Auto Expand Tree
+* Bug fixing and improvements
 
 What's new in 1.5.2:
 * Bug fixing and improvements
