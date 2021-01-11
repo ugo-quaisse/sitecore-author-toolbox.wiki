@@ -1,0 +1,1 @@
+Translate mode copy button
