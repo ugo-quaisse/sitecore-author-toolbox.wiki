@@ -1,4 +1,4 @@
-# Welcome to the sitecore-author-toolbox wiki!
+# Welcome to the Sitecore Author Toolbox wiki!
 
 This extension will help you to save a lot of time by providing a set of handy tools into Sitecore Content Editor.
 
