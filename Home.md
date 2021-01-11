@@ -25,10 +25,11 @@ This extension will help you to save a lot of time by providing a set of handy t
 * [Character counter](#)
 * [Search box](#)
 * [RTL (Arabic, Hebrew, Persian, Urdu, Sindhi)](#)
-* [Help links bar](#)
-* [Reminder bar](#)
 * [Favorites sidebar](#)
 * [Translate mode copy button](#)
+* [Locked item bar](#)
+* [Help links bar](#)
+* [Reminder bar](#)
 * [Fancy message bars](#)
 * [Other enhancements](#)
 
