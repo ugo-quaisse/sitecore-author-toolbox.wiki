@@ -1,8 +1,8 @@
-Welcome to the sitecore-author-toolbox wiki!
+# Welcome to the sitecore-author-toolbox wiki!
 
 This extension will help you to save a lot of time by providing a set of handy tools into Sitecore Content Editor.
 
-Available features:
+## Available features:
 
 ### APPEARANCE
 * Dark mode
@@ -14,7 +14,7 @@ Available features:
 * Syntax highlighter (Html & Scriban)
 * Workbox badge
 
-###CONTENT EDITOR
+### CONTENT EDITOR
 * Publish URL
 * ↳ Live status
 * Grouped errors
