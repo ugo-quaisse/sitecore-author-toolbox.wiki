@@ -4,7 +4,7 @@ This extension will help you to save a lot of time by providing a set of handy t
 
 ## Available features:
 
-### APPEARANCE
+#### APPEARANCE
 * [Dark Mode](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Dark-Mode)
 * ↳ Auto Switch
 * Experimental UI Theme
