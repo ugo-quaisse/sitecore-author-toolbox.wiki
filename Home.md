@@ -8,10 +8,12 @@ This extension will help you to save a lot of time by providing a set of handy t
 * [Dark Mode](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Dark-Mode)
 * [↳ Auto Switch](#)
 * [Experimental UI Theme](#)
-
+* [↳ Material Icons](#)
 #### GENERAL
-* [Notifications (publish & rebuild)](#)
-* [Syntax highlighter (Html & Scriban)](#)
+* [Notifications](#)
+* [Syntax highlighter (Html/Scriban)](#)
+* [Tree auto expand](#)
+* [Search box](#)
 * [Workbox badge](#)
 
 #### CONTENT EDITOR
@@ -19,18 +21,22 @@ This extension will help you to save a lot of time by providing a set of handy t
 * [↳ Live status](#)
 * [Grouped errors](#)
 * [Language flags](#)
-* [Tree auto expand](#)
 * [Tab sections](#)
 * [Reload from where you left off](#)
 * [Character counter](#)
-* [Search box](#)
 * [RTL (Arabic, Hebrew, Persian, Urdu, Sindhi)](#)
 * [Favorites sidebar](#)
 * [Translate mode copy button](#)
+* [Quick Info enhancements](#)
 * [Locked item bar](#)
 * [Help links bar](#)
 * [Reminder bar](#)
 * [Fancy message bars](#)
+* [Other enhancements](#)
+
+#### MEDIA LIBRARY
+* [Media card view](#)
+* [Media list view](#)
 * [Other enhancements](#)
 
 #### EXPERIENCE EDITOR
@@ -43,6 +49,3 @@ This extension will help you to save a lot of time by providing a set of handy t
 #### LAUNCHPAD AND DESKTOP
 * [Extension settings icon](#)
 * [Launchpad Tiles display](#)
-
-#### EXPERIMENTAL FEATURES
-* [Contrasted icons for Experimental UI](#)
