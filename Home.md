@@ -11,8 +11,8 @@ This extension will help you to save a lot of time by providing a set of handy t
 * [↳ Material Icons](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Material-icons-for-Experimental-UI)
 #### GENERAL
 * [Desktop Notifications](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Desktop-Notifications)
-* [Syntax highlighter (Html/Scriban)](#)
-* [Tree auto expand](#)
+* [Syntax highlighter (Html/Scriban)](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Syntax-highlighter)
+* [Tree auto expand](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Tree-auto-expand)
 * [Search box](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Search-box)
 * [Workbox badge](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Workbox-badge)
 
@@ -28,11 +28,11 @@ This extension will help you to save a lot of time by providing a set of handy t
 * [Favorites sidebar](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Favorites-sidebar)
 * [Translate mode copy button](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Translate-mode-copy-button)
 * [Quick Info enhancements](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Quick-info-enhancements)
-* [Locked item bar](#)
-* [Help links bar](#)
-* [Reminder bar](#)
-* [Fancy message bars](#)
-* [Other enhancements](#)
+* [Locked item bar](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Locked-item-bar)
+* [Help links bar](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Help-links-bar)
+* [Reminder bar](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Reminder-bar)
+* [Fancy message bars](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Fancy-message-bars)
+* [Other enhancements](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Content-Editor-Other-enhancements)
 
 #### MEDIA LIBRARY
 * [Media card view](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Media-Library)
@@ -41,11 +41,11 @@ This extension will help you to save a lot of time by providing a set of handy t
 
 #### EXPERIENCE EDITOR
 * [Notification Center](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Notification-Center)
-* [Right click to open in EE](#)
-* [Other enhancements](#)
+* [Right click to open in EE](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Right-click-to-open-in-EE)
+* [Other enhancements](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Experience-Editor-Other-enhancements)
 
 #### EXPERIENCE PROFILE
-* [Gravatar image](#)
+* [Gravatar image](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Gravatar-image)
 
 #### LAUNCHPAD AND DESKTOP
 * [Extension settings icon](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Extension-settings-icon)
