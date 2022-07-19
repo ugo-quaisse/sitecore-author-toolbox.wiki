@@ -1,0 +1,1 @@
+[< Go back home](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki)
