@@ -10,7 +10,7 @@ This extension will help you to save a lot of time by providing a set of handy t
 * [Experimental UI Theme](#)
 * [↳ Material Icons](#)
 #### GENERAL
-* [Desktop Notifications](#)
+* [Desktop Notifications](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Desktop-Notifications)
 * [Syntax highlighter (Html/Scriban)](#)
 * [Tree auto expand](#)
 * [Search box](#)
