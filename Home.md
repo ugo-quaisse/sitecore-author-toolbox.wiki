@@ -18,7 +18,7 @@ This extension will help you to save a lot of time by providing a set of handy t
 
 #### CONTENT EDITOR
 * [Publish URL](#)
-* [↳ Live status](#)
+* [↳ Live status](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Live-URL)
 * [Grouped errors](#)
 * [Language flags](#)
 * [Tab sections](#)
