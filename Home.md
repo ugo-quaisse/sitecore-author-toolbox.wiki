@@ -40,6 +40,7 @@ This extension will help you to save a lot of time by providing a set of handy t
 * [Other enhancements](#)
 
 #### EXPERIENCE EDITOR
+* [Notification Center](#)
 * [Right click to open in EE](#)
 * [Other enhancements](#)
 
