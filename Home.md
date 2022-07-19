@@ -7,7 +7,7 @@ This extension will help you to save a lot of time by providing a set of handy t
 #### APPEARANCE
 * [Dark Mode](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Dark-Mode)
 * [↳ Auto Switch](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Dark-Mode-Auto-Switch)
-* [Experimental UI Theme](#)
+* [Experimental UI Theme](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Experimental-UI-Theme)
 * [↳ Material Icons](#)
 #### GENERAL
 * [Desktop Notifications](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Desktop-Notifications)
@@ -48,5 +48,5 @@ This extension will help you to save a lot of time by providing a set of handy t
 * [Gravatar image](#)
 
 #### LAUNCHPAD AND DESKTOP
-* [Extension settings icon](#)
+* [Extension settings icon](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Extension-settings-icon)
 * [Launchpad Tiles display](#)
