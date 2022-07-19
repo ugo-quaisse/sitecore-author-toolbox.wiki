@@ -1,1 +1,0 @@
-Contrasted icons for Experimental UI
