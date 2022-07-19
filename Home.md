@@ -35,9 +35,9 @@ This extension will help you to save a lot of time by providing a set of handy t
 * [Other enhancements](#)
 
 #### MEDIA LIBRARY
-* [Media card view](#)
-* [Media list view](#)
-* [Other enhancements](#)
+* [Media card view](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Media-Library)
+* [Media list view](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Media-Library)
+* [Other enhancements](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Media-Library)
 
 #### EXPERIENCE EDITOR
 * [Notification Center](#)
