@@ -1,5 +1,7 @@
 # Welcome to the Sitecore Author Toolbox wiki!
 
+<img width="1499" alt="image" src="https://user-images.githubusercontent.com/54071701/179706064-2c8ec985-814d-4222-be1f-9aa9a0432f8f.png">
+
 This extension will help you to save a lot of time by providing a set of handy tools into Sitecore Content Editor.
 
 ## Available features:
