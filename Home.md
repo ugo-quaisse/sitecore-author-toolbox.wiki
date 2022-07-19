@@ -40,7 +40,7 @@ This extension will help you to save a lot of time by providing a set of handy t
 * [Other enhancements](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Media-Library)
 
 #### EXPERIENCE EDITOR
-* [Notification Center](#)
+* [Notification Center](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Notification-Center)
 * [Right click to open in EE](#)
 * [Other enhancements](#)
 
