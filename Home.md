@@ -20,7 +20,7 @@ This extension will help you to save a lot of time by providing a set of handy t
 * [Workbox badge](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Workbox-badge)
 
 #### CONTENT EDITOR
-* [Publish URL](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Publish-URL)
+* [Live URL](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Publish-URL)
 * [↳ Live status](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Live-URL)
 * [Grouped errors](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Grouped-errors)
 * [Language flags](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Language-flags)
