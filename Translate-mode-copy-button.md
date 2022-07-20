@@ -1,1 +1,1 @@
-Translate mode copy button
+<img width="1263" alt="image" src="https://user-images.githubusercontent.com/54071701/179922364-2b10ae00-506b-40d4-919f-5bbaa8c3431b.png">
