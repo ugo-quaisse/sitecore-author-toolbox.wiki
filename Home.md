@@ -52,4 +52,4 @@ This extension will help you to save a lot of time by providing a set of handy t
 
 #### LAUNCHPAD AND DESKTOP
 * [Extension settings icon](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Extension-settings-icon)
-* [Launchpad Tiles display](#)
+* [Launchpad Tiles display](https://github.com/ugo-quaisse/sitecore-author-toolbox/wiki/Launchpad-Tiles-display)
